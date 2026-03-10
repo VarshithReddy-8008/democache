@@ -43,7 +43,8 @@ public class UserController
     // }
 
     @GetMapping("/city/{city}")
-    public String getWeather(@PathVariable String city) {
+    public String getWeather(@PathVariable String city) throws InterruptedException
+     {
         System.out.println("-----------------------------------------");
         return this.wservice.getWeatherByCity(city);
     }
